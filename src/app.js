@@ -5,7 +5,6 @@ app.get('/', (req, res) => res.send('KT3 App'));
 app.get('/health', (req, res) => res.json({ status: 'ok' }));
 
 if (require.main === module) {
-  app.listen(3000, () => console.log('Server running on port 3000'));
+  app.listen(3000, () => console.log('Server on port 3000'));
 }
-
 module.exports = app;
